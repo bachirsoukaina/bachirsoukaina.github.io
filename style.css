@@ -226,3 +226,6 @@ h2 { font-size: clamp(1.9rem, 4.6vw, 3rem); letter-spacing: -.035em; line-height
   html { scroll-behavior: auto; }
   .reveal { opacity: 1; transform: none; }
 }
+
+.plink { align-self: flex-start; font-size: .8rem; font-weight: 600; color: var(--accent); text-decoration: none; }
+.plink:hover { text-decoration: underline; }
