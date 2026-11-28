@@ -4,7 +4,7 @@
   /* ============ DATA (FR / EN) ============ */
   var L = {
     email: "bachirsoukaina03@gmail.com",
-    linkedin: "https://www.linkedin.com/in/soukaina-bachir/",
+    linkedin: "https://www.linkedin.com/in/soukaina-bachir-a36833209/",
     github: "https://github.com/bachirsoukaina"
   };
 
